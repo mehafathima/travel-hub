@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GlobeTrek - Explore the World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5fcff;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    .main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2rem;
+      color: #444;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+      color: #0072ff;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>GlobeTrek</h1>
+    <p>Discover the World's Most Amazing Destinations</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Tours</a>
+    <a href="#">Guides</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="main">
+    <h2>Popular Travel Categories</h2>
+    <div class="categories">
+      <div class="card">
+        <h3>Beaches</h3>
+        <p>Relax on sandy shores with crystal-clear waters.</p>
+      </div>
+      <div class="card">
+        <h3>Mountains</h3>
+        <p>Adventure and peace among breathtaking peaks.</p>
+      </div>
+      <div class="card">
+        <h3>Cities</h3>
+        <p>Explore culture, nightlife, and modern wonders.</p>
+      </div>
+      <div class="card">
+        <h3>Historical</h3>
+        <p>Step into the past with iconic heritage sites.</p>
+      </div>
+      <div class="card">
+        <h3>Wildlife</h3>
+        <p>Discover safaris and natural reserves worldwide.</p>
+      </div>
+      <div class="card">
+        <h3>Adventure</h3>
+        <p>Thrilling activities for the bold traveler.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 GlobeTrek. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
